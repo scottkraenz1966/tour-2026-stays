@@ -3,7 +3,7 @@
 //     falls back to the cached copy only when offline.
 //   - Icons / manifest: cache-first (they rarely change).
 // Bump CACHE_VERSION whenever index.html changes, or devices keep the old copy.
-const CACHE_VERSION = 'stays2026-v1';
+const CACHE_VERSION = 'stays2026-v2';
 const APP_SHELL = [
   './',
   'index.html',
